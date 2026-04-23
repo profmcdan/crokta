@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap');
+
+:root {
+  --color-brand: #ff4800;
+  --color-brand-soft: #fff2eb;
+  --color-surface: #f7f4f1;
+  --color-surface-elevated: #ffffff;
+  --color-border: rgba(25, 25, 25, 0.08);
+  --color-text: #38332f;
+  --color-heading: #191919;
+  --color-body: #524a44;
+  --color-muted: #7f756d;
+  --color-white: #ffffff;
+  --font-display: 'Plus Jakarta Sans', 'Avenir Next', sans-serif;
+  --font-body: 'Manrope', 'Segoe UI', sans-serif;
+  --page-width: min(1180px, calc(100vw - 2rem));
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.6;
+  font-weight: 400;
+  color: var(--color-text);
+  background:
+    radial-gradient(circle at top left, rgba(255, 72, 0, 0.06), transparent 24rem),
+    linear-gradient(180deg, #faf8f6 0%, #f4f1ee 100%);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-padding-top: 5.5rem;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(25, 25, 25, 0.02) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(25, 25, 25, 0.02) 1px, transparent 1px);
+  background-size: 3rem 3rem;
+  mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.75), transparent 90%);
+}
+
+a,
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a {
+  color: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+#root {
+  width: var(--page-width);
+  margin: 0 auto;
+}
+
+main,
+.topbar {
+  width: 100%;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  color: var(--color-heading);
+  font-family: var(--font-display);
+  font-weight: 700;
+  line-height: 1.02;
+}
+
+h1 {
+  font-size: clamp(3rem, 7vw, 5.4rem);
+  letter-spacing: -0.04em;
+}
+
+h2 {
+  font-size: clamp(1.8rem, 4vw, 3rem);
+  letter-spacing: -0.03em;
+}
+
+h3 {
+  font-size: 1.28rem;
+  line-height: 1.2;
+}
+
+p {
+  margin: 0;
+}
+
+section {
+  position: relative;
+}
+
+@media (max-width: 760px) {
+  :root {
+    --page-width: min(1180px, calc(100vw - 1.25rem));
+  }
+
+  html {
+    scroll-padding-top: 5rem;
+  }
+}
